@@ -12,17 +12,17 @@ const ArtistGrid = () => {
     return (
         <section id="artists" className="section-padding">
             <div className="container">
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '4rem' }}>
+                <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
                     <h2 style={{ fontSize: '3rem' }}>The <span className="accent-text">Roster</span></h2>
-                    <p style={{ color: 'var(--muted-text)', maxWidth: '300px' }}>
-                        A curated selection of artists pushing the limits of modern sound.
-                    </p>
                 </div>
 
                 <div style={{
                     display: 'grid',
                     gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
-                    gap: '2rem'
+                    gap: '2rem',
+                    justifyContent: 'center',
+                    maxWidth: '700px',
+                    margin: '0 auto'
                 }}>
                     {artists.map((artist, index) => (
                         <Link to={`/artist/${artist.id}`} key={artist.id} style={{ textDecoration: 'none', color: 'inherit' }}>

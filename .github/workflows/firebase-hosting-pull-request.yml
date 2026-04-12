@@ -21,6 +21,6 @@ jobs:
       - run: npm ci
       - run: npm run build
       - name: Deploy to Firebase Hosting Preview
-        run: npx firebase-tools hosting:channel:deploy pr-${{ github.event.pull_request.number }} --project ratartweb
+        run: npx --yes firebase-tools hosting:channel:deploy pr-${{ github.event.pull_request.number }} --project ratartweb
         env:
           FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}

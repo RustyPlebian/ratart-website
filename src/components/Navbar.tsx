@@ -39,8 +39,6 @@ const Navbar = () => {
                 {/* Desktop Menu */}
                 <div style={{ display: 'flex', gap: '2rem', alignItems: 'center' }} className="desktop-menu">
                     <a href="/#artists" style={{ fontWeight: 700 }}>ARTISTS</a>
-                    <a href="/#shows" style={{ fontWeight: 700 }}>SHOWS</a>
-                    <a href="/#merch" style={{ fontWeight: 700 }}>MERCH</a>
                     <a href="/#about" style={{ fontWeight: 700 }}>ABOUT</a>
                     <a href="/#contact" style={{ fontWeight: 700 }}>CONTACT</a>
                     <div style={{ display: 'flex', gap: '1rem', marginLeft: '1rem' }}>

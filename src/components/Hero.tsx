@@ -36,8 +36,7 @@ const Hero = () => {
                     transition={{ duration: 0.8, delay: 0.5 }}
                 >
                     <h1 style={{ fontSize: 'clamp(3rem, 10vw, 8rem)', marginBottom: '1.5rem' }}>
-                        <span className="glitch" data-text="WORK IN PROGRESS">WORK IN PROGRESS</span><br />
-                        THE <span className="accent-text">SOUND.</span>
+                        <span className="glitch" data-text="WORK IN PROGRESS">WORK IN PROGRESS</span>
                     </h1>
 
                     <motion.p

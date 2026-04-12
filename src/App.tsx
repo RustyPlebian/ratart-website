@@ -10,58 +10,7 @@ function Home() {
       <Hero />
       <ArtistGrid />
 
-      {/* Upcoming Shows Section */}
-      <section id="shows" className="section-padding">
-        <div className="container" style={{ maxWidth: '800px' }}>
-          <h2 style={{ fontSize: '3rem', marginBottom: '3rem', textAlign: 'center' }}>UPCOMING <span className="accent-text">SHOWS</span></h2>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
-            {/* Show Item 1 */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 2fr 1fr', gap: '2rem', padding: '2rem', background: 'var(--secondary-bg)', border: '1px solid rgba(255,255,255,0.1)', alignItems: 'center' }}>
-              <div>
-                <p style={{ fontSize: '2rem', fontWeight: 900, color: 'var(--accent-color)', lineHeight: 1 }}>OCT 24</p>
-                <p style={{ color: 'var(--muted-text)', fontWeight: 700 }}>2026</p>
-              </div>
-              <div>
-                <h3 style={{ fontSize: '1.5rem', marginBottom: '0.25rem' }}>FLESH MACHINE</h3>
-                <p style={{ color: 'var(--muted-text)' }}>Gaukurinn &bull; Reykjavík, IS</p>
-              </div>
-              <div style={{ textAlign: 'right' }}>
-                <a href="#" style={{ padding: '0.75rem 1.5rem', background: 'transparent', color: 'var(--text-color)', border: '1px solid var(--accent-color)', fontWeight: 700, textDecoration: 'none', display: 'inline-block' }}>TICKETS</a>
-              </div>
-            </div>
 
-            {/* Show Item 2 */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 2fr 1fr', gap: '2rem', padding: '2rem', background: 'var(--secondary-bg)', border: '1px solid rgba(255,255,255,0.1)', alignItems: 'center' }}>
-              <div>
-                <p style={{ fontSize: '2rem', fontWeight: 900, color: 'var(--accent-color)', lineHeight: 1 }}>NOV 12</p>
-                <p style={{ color: 'var(--muted-text)', fontWeight: 700 }}>2026</p>
-              </div>
-              <div>
-                <h3 style={{ fontSize: '1.5rem', marginBottom: '0.25rem' }}>HULDA</h3>
-                <p style={{ color: 'var(--muted-text)' }}>Iðnó &bull; Reykjavík, IS</p>
-              </div>
-              <div style={{ textAlign: 'right' }}>
-                <a href="#" style={{ padding: '0.75rem 1.5rem', background: 'transparent', color: 'var(--text-color)', border: '1px solid var(--accent-color)', fontWeight: 700, textDecoration: 'none', display: 'inline-block' }}>TICKETS</a>
-              </div>
-            </div>
-
-            {/* Show Item 3 */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 2fr 1fr', gap: '2rem', padding: '2rem', background: 'var(--secondary-bg)', border: '1px solid rgba(255,255,255,0.1)', alignItems: 'center' }}>
-              <div>
-                <p style={{ fontSize: '2rem', fontWeight: 900, color: 'var(--accent-color)', lineHeight: 1 }}>DEC 05</p>
-                <p style={{ color: 'var(--muted-text)', fontWeight: 700 }}>2026</p>
-              </div>
-              <div>
-                <h3 style={{ fontSize: '1.5rem', marginBottom: '0.25rem' }}>RATART SHOWCASE</h3>
-                <p style={{ color: 'var(--muted-text)' }}>Harpa &bull; Reykjavík, IS</p>
-              </div>
-              <div style={{ textAlign: 'right' }}>
-                <a href="#" style={{ padding: '0.75rem 1.5rem', background: 'var(--accent-color)', color: '#fff', border: '1px solid var(--accent-color)', fontWeight: 700, textDecoration: 'none', display: 'inline-block' }}>TICKETS</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* About Section */}
       <section id="about" className="section-padding">
@@ -73,15 +22,7 @@ function Home() {
         </div>
       </section>
 
-      {/* Merch Teaser Section */}
-      <section id="merch" className="section-padding" style={{ background: 'var(--secondary-bg)' }}>
-        <div className="container">
-          <h2 style={{ fontSize: '3rem', marginBottom: '2rem' }}>MERCH <span className="accent-text">COMING SOON</span></h2>
-          <div style={{ padding: '4rem', border: '5px solid var(--bg-color)', textAlign: 'center' }}>
-            <p style={{ fontSize: '2rem', fontWeight: 900, opacity: 0.1 }}>SHOP UNDER CONSTRUCTION</p>
-          </div>
-        </div>
-      </section>
+
 
       {/* Contact Section */}
       <section id="contact" className="section-padding">

@@ -21,4 +21,12 @@ jobs:
       - name: Deploy to Firebase Hosting
         run: |
           npm install -g firebase-tools
+          if [ -z "${{ secrets.FIREBASE_TOKEN }}" ]; then
+            echo "🚨 ERROR: FIREBASE_TOKEN secret is empty! GitHub didn't provide it." >> $GITHUB_STEP_SUMMARY
+            exit 2
+          fi
+          echo "### Firebase Deploy Output" >> $GITHUB_STEP_SUMMARY
+          echo '```text' >> $GITHUB_STEP_SUMMARY
+          firebase deploy --only hosting --project ratartweb --non-interactive --token "${{ secrets.FIREBASE_TOKEN }}" 2>&1 | tee -a $GITHUB_STEP_SUMMARY || true
+          echo '```' >> $GITHUB_STEP_SUMMARY
           firebase deploy --only hosting --project ratartweb --non-interactive --token "${{ secrets.FIREBASE_TOKEN }}"

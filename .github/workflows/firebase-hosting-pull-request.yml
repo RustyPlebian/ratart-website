@@ -20,8 +20,7 @@ jobs:
           node-version: '24'
       - run: npm ci
       - run: npm run build
-      - uses: FirebaseExtended/action-hosting-deploy@v0
-        with:
-          repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_TASKFLOW_5D692 }}
-          projectId: taskflow-5d692
+      - name: Deploy to Firebase Hosting Preview
+        run: npx firebase-tools hosting:channel:deploy pr-${{ github.event.pull_request.number }} --project ratartweb
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
